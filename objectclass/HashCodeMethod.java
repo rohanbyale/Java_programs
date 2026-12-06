@@ -48,7 +48,6 @@ class FlightSeat {
 
     public int hashCode() {
         return seatNumber.hashCode();
-
     }
 
 }

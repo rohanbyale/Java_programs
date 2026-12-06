@@ -7,7 +7,7 @@ import java.util.*;
 
 class EqualMethod {
     public static void main(String[] args) {
-     
+
         Scanner sc = new Scanner(System.in);
         int studentid = sc.nextInt();
         sc.nextLine();
