@@ -20,9 +20,7 @@ public class UnivercityStudentProfile {
         StudentProfile sp = new StudentProfile(id, name, a, gpa);
 
         System.out.print("Original Student: ");
-        System.out.println(sp);
-
-        
+        System.out.println(sp); 
         
         StudentProfile clonedStudent = sp.clone();
         clonedStudent.adress.city = "Milan";
